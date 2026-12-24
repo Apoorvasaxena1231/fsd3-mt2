@@ -3,6 +3,8 @@
 
 BACKEND DEPLOYMENT LINK:-- https://fsd3-mt2-bgzh.onrender.com
 
+FRONTEND DEPLOYMENT LINK: - https://fsd3-mt2-frontend-8ha6.onrender.com
+
 A full-stack web application that allows students to explore campus events and register for them. It also provides an interface to manage events and registrations.
 
 ## Features
